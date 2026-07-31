@@ -828,9 +828,9 @@ text-align:center;
 src="data:image/png;base64,{LOGO}"
 style="
 position:absolute;
-left:50%;
-top:22%;
-transform:translate(-50%,-50%);
+left:37%;
+top:25%;
+transform:translate(-50%,-70%);
 width:180px;
 opacity:0.20;
 z-index:0;
